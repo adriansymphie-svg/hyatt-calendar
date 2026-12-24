@@ -1,4 +1,17 @@
 {
+ "team": {
+  "salt": "QDt47Q4pFkNAMdiAo+PA+g==",
+  "check": {
+   "iv": "yXgxZLuwMYgDapAc",
+   "data": "hqvoeJB0kjneyOsu3I8mojXOEBufTWF7BB1vj9gdQA=="
+  },
+  "updatedAt": "2026-12-24T10:22:10.035Z"
+ },
+ "wecare": {
+  "iv": "B6PJmuoS/mxM6sfR",
+  "data": "Cr7KabIjTo3/jwZwK8hZ+NZU",
+  "updatedAt": "2026-12-24T10:22:10.035Z"
+ },
  "schedules": {
   "2026-12-20": {
    "days": {
