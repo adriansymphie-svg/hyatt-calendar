@@ -754,11 +754,11 @@
   {
    "id": "cis",
    "label": "Check-in score",
-   "value": "",
+   "value": "64",
    "goal": "80%",
    "unit": "score",
    "at": "2",
-   "updatedAt": "2026-12-24T09:37:27.589Z"
+   "updatedAt": "2026-12-24T10:23:22.206Z"
   },
   {
    "id": "enr",
