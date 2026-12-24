@@ -21,10 +21,10 @@
    "id": "cis",
    "label": "Check-in score",
    "value": "",
-   "goal": "",
+   "goal": "80",
    "unit": "score",
    "at": "2",
-   "updatedAt": ""
+   "updatedAt": "2026-12-24T09:37:15.605Z"
   },
   {
    "id": "enr",
