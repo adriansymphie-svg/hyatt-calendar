@@ -1,4 +1,725 @@
 {
+ "schedules": {
+  "2026-12-20": {
+   "days": {
+    "2026-12-20": {
+     "arr": "156",
+     "dep": "202",
+     "rooms": "208",
+     "occ": "22%",
+     "guests": "255"
+    },
+    "2026-12-21": {
+     "arr": "176",
+     "dep": "179",
+     "rooms": "204",
+     "occ": "21%",
+     "guests": "240"
+    },
+    "2026-12-22": {
+     "arr": "164",
+     "dep": "161",
+     "rooms": "205",
+     "occ": "22%",
+     "guests": "229"
+    },
+    "2026-12-23": {
+     "arr": "140",
+     "dep": "185",
+     "rooms": "159",
+     "occ": "17%",
+     "guests": "185"
+    },
+    "2026-12-24": {
+     "arr": "105",
+     "dep": "135",
+     "rooms": "132",
+     "occ": "14%",
+     "guests": "162"
+    },
+    "2026-12-25": {
+     "arr": "182",
+     "dep": "112",
+     "rooms": "200",
+     "occ": "21%",
+     "guests": "245"
+    },
+    "2026-12-26": {
+     "arr": "163",
+     "dep": "155",
+     "rooms": "217",
+     "occ": "23%",
+     "guests": "270"
+    }
+   },
+   "people": [
+    {
+     "name": "Leah Windsor",
+     "role": "Manager",
+     "section": "",
+     "shifts": {
+      "2026-12-20": {
+       "off": "OFF"
+      },
+      "2026-12-21": {
+       "off": "OFF"
+      },
+      "2026-12-22": {
+       "start": "9:00 AM",
+       "end": "",
+       "sh": 9,
+       "note": ""
+      },
+      "2026-12-23": {
+       "start": "3:30 AM",
+       "end": "",
+       "sh": 3.5,
+       "note": ""
+      },
+      "2026-12-24": {
+       "start": "3:30 AM",
+       "end": "",
+       "sh": 3.5,
+       "note": ""
+      },
+      "2026-12-25": {
+       "start": "7:00 AM",
+       "end": "",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-26": {
+       "start": "7:00 AM",
+       "end": "",
+       "sh": 7,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Adrian Soriano",
+     "role": "Manager",
+     "section": "",
+     "shifts": {
+      "2026-12-20": {
+       "start": "5:00 PM",
+       "end": "4:00 AM",
+       "sh": 17,
+       "note": ""
+      },
+      "2026-12-21": {
+       "start": "11:00 PM",
+       "end": "",
+       "sh": 23,
+       "note": ""
+      },
+      "2026-12-22": {
+       "off": "HOL"
+      },
+      "2026-12-23": {
+       "start": "7:00 PM",
+       "end": "3:30 AM",
+       "sh": 19,
+       "note": ""
+      },
+      "2026-12-24": {
+       "off": "OFF"
+      },
+      "2026-12-25": {
+       "off": "OFF"
+      },
+      "2026-12-26": {
+       "start": "3:00 PM",
+       "end": "",
+       "sh": 15,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Brian Beltran",
+     "role": "Manager",
+     "section": "",
+     "shifts": {
+      "2026-12-20": {
+       "off": "OFF"
+      },
+      "2026-12-21": {
+       "start": "3:30 PM",
+       "end": "",
+       "sh": 15.5,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "7:00 PM",
+       "end": "3:30 AM",
+       "sh": 19,
+       "note": ""
+      },
+      "2026-12-23": {
+       "off": "HOL"
+      },
+      "2026-12-24": {
+       "start": "3:30 PM",
+       "end": "",
+       "sh": 15.5,
+       "note": ""
+      },
+      "2026-12-25": {
+       "start": "3:00 PM",
+       "end": "",
+       "sh": 15,
+       "note": ""
+      },
+      "2026-12-26": {
+       "off": "OFF"
+      }
+     }
+    },
+    {
+     "name": "Camden Brown",
+     "role": "Supervisor",
+     "section": "SUPERVISORS",
+     "shifts": {
+      "2026-12-20": {
+       "start": "7:00 AM",
+       "end": "5:00 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-21": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2026-12-22": {
+       "off": "R/OFF"
+      },
+      "2026-12-23": {
+       "off": "LOA"
+      },
+      "2026-12-25": {
+       "off": "LOA"
+      }
+     }
+    },
+    {
+     "name": "Zaira Koontz",
+     "role": "Supervisor",
+     "section": "SUPERVISORS",
+     "shifts": {
+      "2026-12-20": {
+       "off": "OFF"
+      },
+      "2026-12-21": {
+       "off": "OFF"
+      },
+      "2026-12-22": {
+       "off": "HOL"
+      },
+      "2026-12-23": {
+       "off": "FLOAT"
+      },
+      "2026-12-24": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2026-12-25": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2026-12-26": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Jermaine Smith",
+     "role": "Night auditor",
+     "section": "NIGHT AUDITOR",
+     "shifts": {
+      "2026-12-20": {
+       "off": "LOA"
+      },
+      "2026-12-21": {
+       "off": "LOA"
+      },
+      "2026-12-22": {
+       "off": "LOA"
+      },
+      "2026-12-23": {
+       "off": "LOA"
+      },
+      "2026-12-24": {
+       "off": "LOA"
+      },
+      "2026-12-25": {
+       "off": "LOA"
+      },
+      "2026-12-26": {
+       "off": "LOA"
+      }
+     }
+    },
+    {
+     "name": "Carolina Pineda",
+     "role": "Night auditor",
+     "section": "NIGHT AUDITOR PART TIME",
+     "shifts": {
+      "2026-12-20": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2026-12-21": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2026-12-23": {
+       "off": "OFF"
+      },
+      "2026-12-24": {
+       "off": "OFF"
+      },
+      "2026-12-25": {
+       "off": "OFF"
+      },
+      "2026-12-26": {
+       "start": "6:00 PM",
+       "end": "2:30 AM",
+       "sh": 18,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Lisa Reyna",
+     "role": "Rooms controller",
+     "section": "ROOMS CONTROLLER",
+     "shifts": {
+      "2026-12-20": {
+       "start": "7:00 AM",
+       "end": "3:20 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-21": {
+       "start": "7:00 AM",
+       "end": "3:20 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "7:00 AM",
+       "end": "3:20 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2026-12-23": {
+       "start": "7:00 AM",
+       "end": "3:20 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2026-12-24": {
+       "off": "OFF"
+      },
+      "2026-12-25": {
+       "off": "OFF"
+      },
+      "2026-12-26": {
+       "off": "OFF"
+      }
+     }
+    },
+    {
+     "name": "Sylvie Ferrol",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2026-12-20": {
+       "off": "OFF"
+      },
+      "2026-12-21": {
+       "start": "5:00 AM",
+       "end": "7:00 AM",
+       "sh": 5,
+       "note": "EVENTS"
+      },
+      "2026-12-22": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "EVENTS"
+      },
+      "2026-12-23": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "EVENTS"
+      },
+      "2026-12-24": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "EVENTS"
+      },
+      "2026-12-25": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "EVENTS"
+      },
+      "2026-12-26": {
+       "off": "OFF"
+      }
+     }
+    },
+    {
+     "name": "Ryan Vinson",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2026-12-20": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-21": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-23": {
+       "off": "HOL"
+      },
+      "2026-12-24": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-25": {
+       "off": "R/OFF"
+      },
+      "2026-12-26": {
+       "off": "R/OFF"
+      }
+     }
+    },
+    {
+     "name": "London Larce",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2026-12-20": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2026-12-21": {
+       "off": "OFF"
+      },
+      "2026-12-22": {
+       "off": "OFF"
+      },
+      "2026-12-23": {
+       "start": "4:00 PM",
+       "end": "12:30 AM",
+       "sh": 16,
+       "note": ""
+      },
+      "2026-12-24": {
+       "start": "4:00 PM",
+       "end": "12:30 AM",
+       "sh": 16,
+       "note": ""
+      },
+      "2026-12-25": {
+       "off": "R/OFF"
+      },
+      "2026-12-26": {
+       "off": "R/OFF"
+      }
+     }
+    },
+    {
+     "name": "D'Andrea Washington",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2026-12-20": {
+       "off": "R/OFF"
+      },
+      "2026-12-21": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2026-12-23": {
+       "off": "HOL"
+      },
+      "2026-12-24": {
+       "off": "OFF"
+      },
+      "2026-12-25": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2026-12-26": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Adrian Acuna",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2026-12-20": {
+       "off": "OFF"
+      },
+      "2026-12-21": {
+       "off": "OFF"
+      },
+      "2026-12-22": {
+       "off": "HOL"
+      },
+      "2026-12-23": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "FD"
+      },
+      "2026-12-24": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2026-12-25": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2026-12-26": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      }
+     }
+    },
+    {
+     "name": "Amadou Ba",
+     "role": "Agent",
+     "section": "Part Time",
+     "shifts": {
+      "2026-12-20": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2026-12-21": {
+       "start": "10:00 AM",
+       "end": "6:30 PM",
+       "sh": 10,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "10:00 AM",
+       "end": "6:30 PM",
+       "sh": 10,
+       "note": ""
+      },
+      "2026-12-23": {
+       "off": "OFF"
+      },
+      "2026-12-24": {
+       "off": "OFF"
+      },
+      "2026-12-25": {
+       "off": "OFF"
+      },
+      "2026-12-26": {
+       "start": "10:00 AM",
+       "end": "6:30 PM",
+       "sh": 10,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Jocelyn",
+     "role": "On call",
+     "section": "ON CALL",
+     "shifts": {
+      "2026-12-22": {
+       "off": "R/OFF"
+      }
+     }
+    },
+    {
+     "name": "Jose Vargas",
+     "role": "Bellman",
+     "section": "BELLMAN/SHUTTLE DRIVER",
+     "shifts": {
+      "2026-12-20": {
+       "off": "OFF"
+      },
+      "2026-12-21": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2026-12-22": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2026-12-23": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2026-12-24": {
+       "off": "R/OFF"
+      },
+      "2026-12-25": {
+       "off": "OFF"
+      },
+      "2026-12-26": {
+       "off": "OFF"
+      }
+     }
+    },
+    {
+     "name": "Marquel Russell",
+     "role": "Bellman",
+     "section": "BELLMAN/SHUTTLE DRIVER",
+     "shifts": {
+      "2026-12-20": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2026-12-21": {
+       "off": "OFF"
+      },
+      "2026-12-22": {
+       "off": "OFF"
+      },
+      "2026-12-23": {
+       "off": "HOL"
+      },
+      "2026-12-24": {
+       "start": "10:00 AM",
+       "end": "6:30 PM",
+       "sh": 10,
+       "note": ""
+      },
+      "2026-12-25": {
+       "start": "10:00 AM",
+       "end": "6:30 PM",
+       "sh": 10,
+       "note": ""
+      },
+      "2026-12-26": {
+       "off": "OFF"
+      }
+     }
+    },
+    {
+     "name": "Chris Hagan",
+     "role": "Bellman",
+     "section": "BELLMAN/SHUTTLE DRIVER",
+     "shifts": {
+      "2026-12-20": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2026-12-21": {
+       "off": "OFF"
+      },
+      "2026-12-22": {
+       "off": "OFF"
+      },
+      "2026-12-23": {
+       "off": "HOL"
+      },
+      "2026-12-24": {
+       "off": "R/OFF"
+      },
+      "2026-12-25": {
+       "off": "R/OFF"
+      },
+      "2026-12-26": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      }
+     }
+    }
+   ],
+   "notes": {
+    "2026-12-22": [
+     "2:30PM Santa Exchange!"
+    ]
+   },
+   "file": "DEC 2026.pdf",
+   "from": "2026-12-20",
+   "to": "2026-12-26",
+   "uploadedAt": "2026-12-24T09:40:26.652Z",
+   "updatedAt": "2026-12-24T09:40:26.652Z"
+  }
+ },
  "days": {
   "2026-12-24": {
    "arr": "103",
