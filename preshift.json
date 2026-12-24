@@ -30,10 +30,10 @@
    "id": "enr",
    "label": "Enrollments",
    "value": "",
-   "goal": "",
+   "goal": "24",
    "unit": "count",
    "at": "3",
-   "updatedAt": ""
+   "updatedAt": "2026-12-24T09:37:18.342Z"
   }
  ],
  "training": [],
