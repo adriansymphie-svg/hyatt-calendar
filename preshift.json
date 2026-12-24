@@ -1,0 +1,42 @@
+{
+ "days": {
+  "2026-12-24": {
+   "arr": "103",
+   "updatedAt": "2026-12-24T09:36:55.300Z"
+  }
+ },
+ "scoresNote": "Month to date",
+ "scores": [
+  {
+   "id": "css",
+   "label": "Customer service score",
+   "value": "",
+   "goal": "",
+   "unit": "score",
+   "at": "1",
+   "updatedAt": ""
+  },
+  {
+   "id": "cis",
+   "label": "Check-in score",
+   "value": "",
+   "goal": "",
+   "unit": "score",
+   "at": "2",
+   "updatedAt": ""
+  },
+  {
+   "id": "enr",
+   "label": "Enrollments",
+   "value": "",
+   "goal": "",
+   "unit": "count",
+   "at": "3",
+   "updatedAt": ""
+  }
+ ],
+ "training": [],
+ "announcements": [],
+ "deleted": {},
+ "meta": {}
+}
