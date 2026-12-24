@@ -2,10 +2,10 @@
  "days": {
   "2026-12-24": {
    "arr": "103",
-   "updatedAt": "2026-12-24T09:36:55.300Z"
+   "updatedAt": "2026-12-24T09:37:01.004Z",
+   "dep": "138"
   }
  },
- "scoresNote": "Month to date",
  "scores": [
   {
    "id": "css",
@@ -38,5 +38,6 @@
  "training": [],
  "announcements": [],
  "deleted": {},
- "meta": {}
+ "meta": {},
+ "scoresNote": "Month to date"
 }
