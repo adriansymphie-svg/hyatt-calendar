@@ -745,11 +745,11 @@
   {
    "id": "css",
    "label": "Customer service score",
-   "value": "55.0",
+   "value": "55.0%",
    "goal": "70%",
    "unit": "score",
    "at": "1",
-   "updatedAt": "2026-12-24T10:23:14.245Z"
+   "updatedAt": "2026-12-24T10:23:35.598Z"
   },
   {
    "id": "cis",
