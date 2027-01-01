@@ -765,6 +765,735 @@
    "to": "2026-12-26",
    "uploadedAt": "2026-12-24T09:40:26.652Z",
    "updatedAt": "2026-12-24T09:40:26.652Z"
+  },
+  "2027-01-03": {
+   "days": {
+    "2027-01-03": {
+     "arr": "155",
+     "dep": "174",
+     "rooms": "209",
+     "occ": "22.35%",
+     "guests": "227"
+    },
+    "2027-01-04": {
+     "arr": "155",
+     "dep": "158",
+     "rooms": "206",
+     "occ": "22%",
+     "guests": "219"
+    },
+    "2027-01-05": {
+     "arr": "137",
+     "dep": "110",
+     "rooms": "233",
+     "occ": "25%",
+     "guests": "251"
+    },
+    "2027-01-06": {
+     "arr": "134",
+     "dep": "135",
+     "rooms": "232",
+     "occ": "25%",
+     "guests": "243"
+    },
+    "2027-01-07": {
+     "arr": "170",
+     "dep": "147",
+     "rooms": "255",
+     "occ": "27%",
+     "guests": "263"
+    },
+    "2027-01-08": {
+     "arr": "396",
+     "dep": "134",
+     "rooms": "517",
+     "occ": "54%",
+     "guests": "537"
+    },
+    "2027-01-09": {
+     "arr": "493",
+     "dep": "121",
+     "rooms": "889",
+     "occ": "93%",
+     "guests": "912"
+    }
+   },
+   "people": [
+    {
+     "name": "Info",
+     "role": "Agent",
+     "section": "",
+     "shifts": {
+      "2027-01-05": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "Career Spring"
+      },
+      "2027-01-06": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "United"
+      },
+      "2027-01-07": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "United"
+      },
+      "2027-01-08": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "United"
+      },
+      "2027-01-09": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "United"
+      }
+     }
+    },
+    {
+     "name": "Leah Windsor",
+     "role": "Manager",
+     "section": "MANAGERS",
+     "shifts": {
+      "2027-01-03": {
+       "start": "7:00 AM",
+       "end": "",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "off": "OFF"
+      },
+      "2027-01-06": {
+       "start": "10:00 AM",
+       "end": "",
+       "sh": 10,
+       "note": ""
+      },
+      "2027-01-07": {
+       "start": "7:00 AM",
+       "end": "",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-08": {
+       "start": "7:00 AM",
+       "end": "",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "7:00 AM",
+       "end": "",
+       "sh": 7,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Adrian Soriano",
+     "role": "Manager",
+     "section": "MANAGERS",
+     "shifts": {
+      "2027-01-03": {
+       "start": "3:00 PM",
+       "end": "",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-04": {
+       "start": "3:00 PM",
+       "end": "",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-05": {
+       "off": "OFF"
+      },
+      "2027-01-06": {
+       "off": "OFF"
+      },
+      "2027-01-07": {
+       "start": "",
+       "end": "",
+       "sh": null,
+       "note": "JURY"
+      },
+      "2027-01-08": {
+       "start": "10:00 AM",
+       "end": "",
+       "sh": 10,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "3:00 PM",
+       "end": "",
+       "sh": 15,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Brian Beltran",
+     "role": "Manager",
+     "section": "MANAGERS",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "start": "3:30 PM",
+       "end": "",
+       "sh": 15.5,
+       "note": ""
+      },
+      "2027-01-06": {
+       "start": "3:30 PM",
+       "end": "",
+       "sh": 15.5,
+       "note": ""
+      },
+      "2027-01-07": {
+       "start": "3:30 PM",
+       "end": "",
+       "sh": 15.5,
+       "note": ""
+      },
+      "2027-01-08": {
+       "start": "3:30 PM",
+       "end": "",
+       "sh": 15.5,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "11:00 AM",
+       "end": "",
+       "sh": 11,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Camden Brown",
+     "role": "Supervisor",
+     "section": "SUPERVISORS",
+     "shifts": {
+      "2027-01-03": {
+       "off": "LOA"
+      },
+      "2027-01-04": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2027-01-05": {
+       "off": "R/OFF"
+      },
+      "2027-01-06": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Zaira Koontz",
+     "role": "Supervisor",
+     "section": "SUPERVISORS",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "off": "HOL"
+      },
+      "2027-01-06": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2027-01-07": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2027-01-08": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "11:00 PM",
+       "end": "7:30 AM",
+       "sh": 23,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Jermaine Smith",
+     "role": "Night auditor",
+     "section": "NIGHT AUDITOR",
+     "shifts": {
+      "2027-01-03": {
+       "off": "LOA"
+      },
+      "2027-01-04": {
+       "off": "LOA"
+      },
+      "2027-01-05": {
+       "off": "LOA"
+      },
+      "2027-01-06": {
+       "off": "LOA"
+      },
+      "2027-01-07": {
+       "off": "LOA"
+      },
+      "2027-01-08": {
+       "off": "LOA"
+      },
+      "2027-01-09": {
+       "off": "LOA"
+      }
+     }
+    },
+    {
+     "name": "Carolina Pineda",
+     "role": "Night auditor",
+     "section": "NIGHT AUDITOR PART TIME",
+     "shifts": {
+      "2027-01-03": {
+       "start": "11:30 PM",
+       "end": "8:00 AM",
+       "sh": 23.5,
+       "note": ""
+      },
+      "2027-01-04": {
+       "start": "11:30 PM",
+       "end": "8:00 AM",
+       "sh": 23.5,
+       "note": ""
+      },
+      "2027-01-05": {
+       "off": "OFF"
+      },
+      "2027-01-06": {
+       "off": "OFF"
+      },
+      "2027-01-07": {
+       "off": "OFF"
+      },
+      "2027-01-08": {
+       "off": "OFF"
+      },
+      "2027-01-09": {
+       "start": "11:30 PM",
+       "end": "8:00 AM",
+       "sh": 23.5,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Lisa Reyna",
+     "role": "Rooms controller",
+     "section": "ROOMS CONTROLLER",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2027-01-06": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2027-01-07": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "FD"
+      },
+      "2027-01-08": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "PBX"
+      },
+      "2027-01-09": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "FD"
+      }
+     }
+    },
+    {
+     "name": "Sylvie Ferrol",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "start": "5:00 AM",
+       "end": "5:30 PM",
+       "sh": 5,
+       "note": "FD/EV"
+      },
+      "2027-01-05": {
+       "start": "8:30 AM",
+       "end": "5:00 PM",
+       "sh": 8.5,
+       "note": "EVENTS"
+      },
+      "2027-01-06": {
+       "start": "8:30 AM",
+       "end": "5:00 PM",
+       "sh": 8.5,
+       "note": "EVENT"
+      },
+      "2027-01-07": {
+       "start": "8:30 AM",
+       "end": "5:00 PM",
+       "sh": 8.5,
+       "note": "EVENTS"
+      },
+      "2027-01-08": {
+       "start": "6:00 AM",
+       "end": "2:30 PM",
+       "sh": 6,
+       "note": "FD"
+      },
+      "2027-01-09": {
+       "start": "6:00 AM",
+       "end": "2:30 PM",
+       "sh": 6,
+       "note": "FD"
+      }
+     }
+    },
+    {
+     "name": "Ryan Vinson",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2027-01-03": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-04": {
+       "off": "VAC"
+      },
+      "2027-01-05": {
+       "off": "OFF"
+      },
+      "2027-01-06": {
+       "off": "OFF"
+      },
+      "2027-01-07": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-08": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "10:00 AM",
+       "end": "6:30 PM",
+       "sh": 10,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "D'Andrea Washington",
+     "role": "Agent",
+     "section": "FRONT DESK HOSTS",
+     "shifts": {
+      "2027-01-03": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "off": "OFF"
+      },
+      "2027-01-06": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-07": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-08": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Amadou Ba",
+     "role": "Agent",
+     "section": "Part Time",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-05": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-06": {
+       "off": "OFF"
+      },
+      "2027-01-07": {
+       "off": "OFF"
+      },
+      "2027-01-08": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "8:30 PM",
+       "end": "",
+       "sh": 20.5,
+       "note": "12:00 NOON"
+      }
+     }
+    },
+    {
+     "name": "London Larce",
+     "role": "Agent",
+     "section": "ON CALL",
+     "shifts": {
+      "2027-01-03": {
+       "start": "9:00 AM",
+       "end": "5:30 PM",
+       "sh": 9,
+       "note": "PBX"
+      },
+      "2027-01-04": {
+       "start": "4:00 PM",
+       "end": "12:30 AM",
+       "sh": 16,
+       "note": ""
+      },
+      "2027-01-05": {
+       "start": "4:00 PM",
+       "end": "12:30 AM",
+       "sh": 16,
+       "note": ""
+      },
+      "2027-01-06": {
+       "off": "OFF"
+      },
+      "2027-01-07": {
+       "off": "OFF"
+      },
+      "2027-01-08": {
+       "off": "OFF"
+      },
+      "2027-01-09": {
+       "start": "4:00 PM",
+       "end": "12:30 AM",
+       "sh": 16,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Jose Vargas",
+     "role": "Bellman",
+     "section": "BELLMAN/SHUTTLE DRIVER",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2027-01-05": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2027-01-06": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2027-01-07": {
+       "off": "OFF"
+      },
+      "2027-01-08": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      }
+     }
+    },
+    {
+     "name": "Marquel Russell",
+     "role": "Bellman",
+     "section": "BELLMAN/SHUTTLE DRIVER",
+     "shifts": {
+      "2027-01-03": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": ""
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "off": "R/OFF"
+      },
+      "2027-01-06": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": "FD"
+      },
+      "2027-01-07": {
+       "start": "7:00 AM",
+       "end": "3:30 PM",
+       "sh": 7,
+       "note": ""
+      },
+      "2027-01-08": {
+       "off": "OFF"
+      },
+      "2027-01-09": {
+       "start": "11:00 AM",
+       "end": "7:30 PM",
+       "sh": 11,
+       "note": "FD"
+      }
+     }
+    },
+    {
+     "name": "Chris Hagan",
+     "role": "Bellman",
+     "section": "BELLMAN/SHUTTLE DRIVER",
+     "shifts": {
+      "2027-01-03": {
+       "off": "OFF"
+      },
+      "2027-01-04": {
+       "off": "OFF"
+      },
+      "2027-01-05": {
+       "off": "OFF"
+      },
+      "2027-01-06": {
+       "off": "OFF"
+      },
+      "2027-01-07": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-08": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      },
+      "2027-01-09": {
+       "start": "3:00 PM",
+       "end": "11:30 PM",
+       "sh": 15,
+       "note": ""
+      }
+     }
+    }
+   ],
+   "notes": {},
+   "file": "Pasted from Excel",
+   "from": "2027-01-03",
+   "to": "2027-01-09",
+   "uploadedAt": "2027-01-01T03:19:45.027Z",
+   "updatedAt": "2027-01-01T03:19:45.027Z"
   }
  },
  "days": {
