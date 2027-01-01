@@ -38,14 +38,6 @@
    "ownerHash": "75ac2c5c04d63627a8401d1bf1ef5b6de6396b61ea1884762e436e7a09107007"
   },
   {
-   "id": "pmmycihnwpzm5d",
-   "at": "2027-01-01T04:47:40.873Z",
-   "updatedAt": "2027-01-01T04:57:39.035Z",
-   "iv": "NhmbNm7tLyRjVB6f",
-   "data": "lUtVy8eRXWobBC1LjsmSQ8u7XPfEmg/+hdO0RinFMpTRNu9CHoi1MjC65G/Y5NzCSiyMPhJdhNi7m+0pKyQG/lIGhB0t0GB6ax2TNDAEMkltSOOOQLijzf/DPcTSX74r57TU0e1Er7ABehzsBYW1+uPDO4sXepPhLCcNGh87c7TAWWXxDUjaIAG6g0wJIhiuzSTFqlq8KjDsHZb/iBL3zdUw8/rLdtYdt/HMXwG1zcy7EcAT9Jh1dOFTCndixXW52U9jIfXpMGrG7S7UsRLSnPyFmqzpH4mQlInbgPxsKNjQgRmhUBVDBkk=",
-   "ownerHash": "75ac2c5c04d63627a8401d1bf1ef5b6de6396b61ea1884762e436e7a09107007"
-  },
-  {
    "id": "pmmycior6htzkl",
    "at": "2027-01-01T04:53:11.705Z",
    "updatedAt": "2027-01-01T04:53:11.705Z",
@@ -2268,7 +2260,8 @@
   "pamycdy7jbvibu": "2027-01-01T02:46:07.280Z",
   "amy21vodgru7v": "2027-01-01T02:56:46.278Z",
   "pamycetcps6was": "2027-01-01T03:49:58.137Z",
-  "pamyceswg58kul": "2027-01-01T03:50:00.099Z"
+  "pamyceswg58kul": "2027-01-01T03:50:00.099Z",
+  "pmmycihnwpzm5d": "2027-01-01T09:25:46.110Z"
  },
  "meta": {},
  "scoresNote": "Month to date"
