@@ -28,7 +28,16 @@
   "authHash": "529ab08116733999513bbef472f7156534802369a711ca1f72485b8f58266fc8"
  },
  "passAgent": [],
- "passMgr": [],
+ "passMgr": [
+  {
+   "id": "pmmychc4mqibdi",
+   "at": "2027-01-01T04:15:22.994Z",
+   "updatedAt": "2027-01-01T04:15:22.994Z",
+   "iv": "4o7QHvkAFnkqmNDH",
+   "data": "iUPvsIDW1zIt/bwU9Bz9qm/XbfRz82k9NrPaTQPOCH9gjuCMTPB/2mJ1BQFlgUT2S4B4ZuNTqr7iVK/zAq0Y2CTB9X90tO249rcucBU2y3joKDeHDXAUV1mz8R3dpm3B46MVlYlfyza9MtM2hJgZ6O0AQmUSY5VF8OIouW0h7lsv1aGwEvefVsuRSnb4lagkLzU79aT0k0jC0HZc7HwZ4oGhcklCbcqnZWcehqyYzEAq7c5ystcUFHOtXwoXzCOT+Ut/OdHF8u9OH/WI1O2E+4l1sFFkcZLEFgaKGMtnY/Y/0vBurIsLKPtdJFsu0micNL9PZBlr+Nn1R5oPgy7LRxvQlQd2YXyXDZixX+2fQyvkxstaDewuCb8ejHOY20T16+Mp2hGq0hxrf9vCev9yZHcJUJv/GNlV3TC0nQrz0cJFqX+YrmeBbDaj9/ynNKtHafj8impmdLJkyP9YepFjDCEkYdgygtABHUzaNJAUuK7499nRpwJVuGJrP25/yz4VbTVWK6b2jiemkYGKO9NTjSjXwXNKRcNalvRAkk4vXCv+ZBsZpadc4BZ2eWI0jiOT7oceedXDX+ZAqY+Muu8KJ5fDaoWfmlWIJP44nsnWisSPLQ4ARKnzL+Vd3aNQ7aS7/XeINQ==",
+   "ownerHash": "75ac2c5c04d63627a8401d1bf1ef5b6de6396b61ea1884762e436e7a09107007"
+  }
+ ],
  "schedules": {
   "2026-12-20": {
    "days": {
