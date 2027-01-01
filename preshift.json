@@ -27,16 +27,7 @@
   "updatedAt": "2027-01-01T03:01:05.863Z",
   "authHash": "529ab08116733999513bbef472f7156534802369a711ca1f72485b8f58266fc8"
  },
- "passAgent": [
-  {
-   "id": "pamyceswg58kul",
-   "at": "2027-01-01T03:04:26.693Z",
-   "updatedAt": "2027-01-01T03:04:26.693Z",
-   "iv": "ovq3TTFVsgCW6Y3Y",
-   "data": "Qg7DLe3mXm+9WcMBQMkveJWFpESfPjb8h6MDQvyAPbQ4DsJohoPj2E7UbZWNszpsGFgeA0P4Dx9FCGdeflviklcD1WBy3990rebPn1p5chI8oPgu0GlW58vDm3IpMtif4TdzspkkgiufxNrE2xt6no8Ovsmmsp8=",
-   "ownerHash": "75ac2c5c04d63627a8401d1bf1ef5b6de6396b61ea1884762e436e7a09107007"
-  }
- ],
+ "passAgent": [],
  "passMgr": [],
  "schedules": {
   "2026-12-20": {
@@ -2245,7 +2236,8 @@
   "pamycdy8s3qeb6": "2027-01-01T02:46:05.475Z",
   "pamycdy7jbvibu": "2027-01-01T02:46:07.280Z",
   "amy21vodgru7v": "2027-01-01T02:56:46.278Z",
-  "pamycetcps6was": "2027-01-01T03:49:58.137Z"
+  "pamycetcps6was": "2027-01-01T03:49:58.137Z",
+  "pamyceswg58kul": "2027-01-01T03:50:00.099Z"
  },
  "meta": {},
  "scoresNote": "Month to date"
