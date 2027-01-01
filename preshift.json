@@ -794,17 +794,12 @@
    "text": "",
    "at": "2026-12-24T21:04:41.157Z",
    "updatedAt": "2026-12-24T21:04:49.618Z"
-  },
-  {
-   "id": "amy21vodgru7v",
-   "text": "Holiday party @ 2:30PM in G&P",
-   "at": "2026-12-24T21:04:59.428Z",
-   "updatedAt": "2026-12-24T21:04:59.428Z"
   }
  ],
  "deleted": {
   "pamycdy8s3qeb6": "2027-01-01T02:46:05.475Z",
-  "pamycdy7jbvibu": "2027-01-01T02:46:07.280Z"
+  "pamycdy7jbvibu": "2027-01-01T02:46:07.280Z",
+  "amy21vodgru7v": "2027-01-01T02:56:46.278Z"
  },
  "meta": {},
  "scoresNote": "Month to date"
