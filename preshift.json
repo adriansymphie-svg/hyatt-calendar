@@ -25,15 +25,7 @@
   "tok": null,
   "updatedAt": "2026-12-24T21:11:34.822Z"
  },
- "passAgent": [
-  {
-   "id": "pamycdy7jbvibu",
-   "at": "2027-01-01T02:40:34.727Z",
-   "updatedAt": "2027-01-01T02:40:37.041Z",
-   "iv": "kuMdTSjwhhNQCVo7",
-   "data": "+XXskZW04hEXfbfiMHhVyMbEb11X5/4VQ6SKs6I6DkJ5j6oBFV52CcUGUf69j3RD0vTWuld3w3Ol4kp+pol+OuQGYVD1zYMcoWik20WFIctZD3AdfozfxouVS9PahKypTj5SNaP2HT7n"
-  }
- ],
+ "passAgent": [],
  "passMgr": [],
  "schedules": {
   "2026-12-20": {
@@ -810,7 +802,8 @@
   }
  ],
  "deleted": {
-  "pamycdy8s3qeb6": "2027-01-01T02:46:05.475Z"
+  "pamycdy8s3qeb6": "2027-01-01T02:46:05.475Z",
+  "pamycdy7jbvibu": "2027-01-01T02:46:07.280Z"
  },
  "meta": {},
  "scoresNote": "Month to date"
