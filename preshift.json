@@ -1,4 +1,6 @@
 {
+ "helper": "https://hyatt-pass-on.hyattregencyhoustondwt.workers.dev",
+ "helperAt": "2027-01-01T02:38:31.094Z",
  "callouts": [],
  "team": {
   "salt": "5CxKztY55VMkbQsn7euS/Q==",
@@ -6,7 +8,8 @@
    "iv": "BfVC8QYkcXYZOYZi",
    "data": "ZRIZqsS/a4FCwv80daeLZJcct+lHgl/x8Tq73ONh8w=="
   },
-  "updatedAt": "2026-12-24T10:22:22.332Z"
+  "updatedAt": "2027-01-01T02:38:31.094Z",
+  "authHash": "42f772f71defeb1a9dcbe6923909eb97de50a7cd99e3dee704486a40b9762540"
  },
  "wecare": {
   "iv": "iPJ5om/dLREfWRjP",
