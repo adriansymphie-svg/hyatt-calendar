@@ -35,14 +35,6 @@
    "iv": "ovq3TTFVsgCW6Y3Y",
    "data": "Qg7DLe3mXm+9WcMBQMkveJWFpESfPjb8h6MDQvyAPbQ4DsJohoPj2E7UbZWNszpsGFgeA0P4Dx9FCGdeflviklcD1WBy3990rebPn1p5chI8oPgu0GlW58vDm3IpMtif4TdzspkkgiufxNrE2xt6no8Ovsmmsp8=",
    "ownerHash": "75ac2c5c04d63627a8401d1bf1ef5b6de6396b61ea1884762e436e7a09107007"
-  },
-  {
-   "id": "pamycetcps6was",
-   "at": "2027-01-01T03:04:47.776Z",
-   "updatedAt": "2027-01-01T03:04:47.776Z",
-   "iv": "9z8+zzZY0nJZIbE5",
-   "data": "4N7R4Bwpyk1XT2eT5gYdDIfoz0IxDuVUApr0hJCNL28me9RYVIXA+Ytlk6YQFB6ts/BkTfyc7rxNjtPBCsoj1w+jooQ6hPynGnQJH+OFaiYnpzHmx0/ZiEJr11WEn76K1qEeT0rmwUPnfskyPLs+Ju82xsn+1R47VuJGHP+DxF7cOpWpafeN3Z21YxgIiUJQ4F9YgTwf1oCKP2oSYKKEcVifRrLiRXaTtgD5EXrstCyoxn6BOBDcD6tFjwdnpSS10x6F",
-   "ownerHash": "75ac2c5c04d63627a8401d1bf1ef5b6de6396b61ea1884762e436e7a09107007"
   }
  ],
  "passMgr": [],
@@ -2252,7 +2244,8 @@
  "deleted": {
   "pamycdy8s3qeb6": "2027-01-01T02:46:05.475Z",
   "pamycdy7jbvibu": "2027-01-01T02:46:07.280Z",
-  "amy21vodgru7v": "2027-01-01T02:56:46.278Z"
+  "amy21vodgru7v": "2027-01-01T02:56:46.278Z",
+  "pamycetcps6was": "2027-01-01T03:49:58.137Z"
  },
  "meta": {},
  "scoresNote": "Month to date"
