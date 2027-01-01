@@ -32,13 +32,6 @@
    "updatedAt": "2027-01-01T02:40:37.041Z",
    "iv": "kuMdTSjwhhNQCVo7",
    "data": "+XXskZW04hEXfbfiMHhVyMbEb11X5/4VQ6SKs6I6DkJ5j6oBFV52CcUGUf69j3RD0vTWuld3w3Ol4kp+pol+OuQGYVD1zYMcoWik20WFIctZD3AdfozfxouVS9PahKypTj5SNaP2HT7n"
-  },
-  {
-   "id": "pamycdy8s3qeb6",
-   "at": "2027-01-01T02:40:36.339Z",
-   "updatedAt": "2027-01-01T02:40:38.725Z",
-   "iv": "TAn9ikc7tiJ/PxP6",
-   "data": "TKq/tO0eAgNKr5JiObv6ih3q9Oq/kYJxoDhwOXBksPkpPKzXoHnStObx5h1svQ+ny0MIaHNCBW7zQ+4t3hOi0fzORSLc7nDDdQoArtbmnDeI+ODyKwEB04BAKPQjA6P0k8uKy8lNV9Z6"
   }
  ],
  "passMgr": [],
@@ -816,7 +809,9 @@
    "updatedAt": "2026-12-24T21:04:59.428Z"
   }
  ],
- "deleted": {},
+ "deleted": {
+  "pamycdy8s3qeb6": "2027-01-01T02:46:05.475Z"
+ },
  "meta": {},
  "scoresNote": "Month to date"
 }
