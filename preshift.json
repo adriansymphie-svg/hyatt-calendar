@@ -2225,11 +2225,11 @@
   {
    "id": "enr",
    "label": "Enrollments",
-   "value": "11%",
+   "value": "0",
    "goal": "24%",
    "unit": "count",
    "at": "3",
-   "updatedAt": "2026-12-24T10:23:31.294Z"
+   "updatedAt": "2027-01-02T00:56:55.924Z"
   }
  ],
  "training": [],
