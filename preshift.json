@@ -2207,11 +2207,11 @@
   {
    "id": "css",
    "label": "Customer service score",
-   "value": "55.0%",
+   "value": "0",
    "goal": "70%",
    "unit": "score",
    "at": "1",
-   "updatedAt": "2026-12-24T10:23:35.598Z"
+   "updatedAt": "2027-01-02T00:56:51.619Z"
   },
   {
    "id": "cis",
