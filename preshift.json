@@ -2237,7 +2237,14 @@
    "updatedAt": "2027-01-02T00:56:55.924Z"
   }
  ],
- "training": [],
+ "training": [
+  {
+   "id": "tmydq32ei8nrr",
+   "text": "- Booking.com reservations and ensuring that we are checking if the reservation has a Virtual Credit Card",
+   "at": "2027-01-02T01:08:02.922Z",
+   "updatedAt": "2027-01-02T01:08:02.922Z"
+  }
+ ],
  "announcements": [
   {
    "id": "amy21va9x5cin",
